@@ -1,0 +1,6 @@
+sounddevice
+numpy
+basic-pitch
+soundfile
+music21
+pillow

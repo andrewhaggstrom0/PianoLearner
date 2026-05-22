@@ -1,0 +1,19 @@
+# Claude-specific notes (not for the repo)
+CLAUDE.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# App outputs
+sessions/
+scans/
